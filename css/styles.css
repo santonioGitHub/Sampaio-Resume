@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+}
+
+
+.contenu{
+    width: 500px;
+    margin: 10px auto;
+    /*background-color: aliceblue;*/
+    
+}
+
+.details{
+    /*background-color: beige;*/
+    height: 180px;
+
+}
+
+.details img{
+    height: 185px;
+    float: left;
+    border-radius: 50%;
+    height: 170px;
+    width: 170px;
+    /* margin: 20px 18px 20px 20px; */
+}
+h1,h2{
+    text-align: center;
+    margin-bottom: 8px;
+    margin-top: 0;
+}
+h1{
+    color: purple;
+}
+h2{
+    color: rebeccapurple;
+}
+
+a-brands fa-google{
+    color: yellow;
+}
+.cv-section p b i{
+    color: blue;
+}
+
+hr{
+    margin-top: 5px;
+   border-width: 2px;
+   border-color: pink;
+}
+.list-details li i{
+    color:purple;
+}
+.list-details{
+    /*background-color:blanchedalmond;*/
+    float: left;
+    list-style-type: none;
+    margin-top: 40px;
+
+}
+
+.cv-section{
+    /* background-color:azure; */
+    margin: 15px;
+
+}
+
+div.cv-section h1,h2{
+    margin-top: 15px;
+}
+
